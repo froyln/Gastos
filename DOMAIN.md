@@ -1,6 +1,4 @@
-# AGENTS.md — Business Context: Expense Tracking App
-
-Domain document. Describes **what** the app does and **why**. Contains no code style rules (see `CLAUDE.md`) and no execution steps (see `plan.md`).
+# Business context: Expense Tracking App
 
 ---
 
